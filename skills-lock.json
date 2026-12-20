@@ -1,0 +1,45 @@
+{
+  "skills": {
+    "floating-point": {
+      "commit": "35766f5523b532a7d4dbfaa951fd74451abda7f0",
+      "computedHash": "ab4039ad57043b64e4c3cd6d9f9ffe80e8cc9277eb7b200935006c1caecdd66b",
+      "installMode": "copy",
+      "skillPath": "skills/floating-point/SKILL.md",
+      "source": "auralshin/coding-skills",
+      "sourceType": "github"
+    },
+    "memory-hierarchy-and-caches": {
+      "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+      "computedHash": "2e7338df3c0ace4538e6fd6976000113859dabd139c73e74116ac711db3ef6f5",
+      "installMode": "copy",
+      "skillPath": "skills/computer-architecture/memory-hierarchy-and-caches/SKILL.md",
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github"
+    },
+    "rust-best-practices": {
+      "commit": "7bb6475737811c4e20d6cee177d582b091ad44e0",
+      "computedHash": "7e12e68aa50152eb7ba9ea1f88ca5380c846ea0175f8ab6788bb79b7faf12ca0",
+      "installMode": "copy",
+      "skillPath": "skills/rust-best-practices/SKILL.md",
+      "source": "apollographql/skills",
+      "sourceType": "github"
+    },
+    "simd-intrinsics": {
+      "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+      "computedHash": "1625089a4a9f63334b72a84442633d531d180f3559d13db6fb40f070bccdc4d0",
+      "installMode": "copy",
+      "skillPath": "skills/low-level-programming/simd-intrinsics/SKILL.md",
+      "source": "mohitmishra786/low-level-dev-skills",
+      "sourceType": "github"
+    },
+    "universal-scalability-law": {
+      "commit": "35766f5523b532a7d4dbfaa951fd74451abda7f0",
+      "computedHash": "4fbfe6a87af51a0c0755bb15ac16aa3c509bec850870906f736a3d64d2c6b63a",
+      "installMode": "copy",
+      "skillPath": "skills/universal-scalability-law/SKILL.md",
+      "source": "auralshin/coding-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

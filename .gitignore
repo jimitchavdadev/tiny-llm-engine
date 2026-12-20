@@ -1,0 +1,7 @@
+/target/
+/weights/*.bin
+/weights/*.safetensors
+/weights/*.gguf
+*.profraw
+*.profdata
+.DS_Store
