@@ -17,3 +17,4 @@ When opening this repository in a new session:
 - `simd-intrinsics`
 - `floating-point`
 - `universal-scalability-law`
+- `e2e-testing-patterns`
