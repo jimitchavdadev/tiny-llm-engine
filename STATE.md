@@ -1,14 +1,15 @@
 # Project State — `tiny-llm-engine`
 
-- **Status**: Phase 1 Complete (Scaffold, docs, skills on `main`; ready to branch for Phase 2–4)
-- **Active Branch**: `main`
-- **Last Verified Command**: `npx skills add` audit checks passed
-- **Folder Size Cap**: < 1 GB (currently < 1 MB)
+- **Status**: Phases 1–4 Complete, verified on real `stories15M.bin` weights, and merged to `main`
+- **Active Branch**: `main` (merged from `feat/implementation-phases`)
+- **Last Verified Commands**:
+  - `cargo test`: 4/4 passed (`test_math_kernels`, `test_bpe_tokenizer_roundtrip`, `test_safetensors_f32_f16_bf16`, `test_synthetic_llama2_bin_forward_and_kv_cache`)
+  - `cargo run --release -- --model weights/stories15M.bin --tokenizer weights/tokenizer.bin --prompt "Once upon a time" --steps 64 --temp 0.0 --profile`: 100.65 tok/s (~6.13 GB/s effective weight BW; 97.7% in linear matmul projections, with `lm_head` at 58.4% and `ffn` at 26.2%)
+- **Folder Size Cap**: < 1 GB (check with `du -sh .`)
 
 ## Where We Left Off
-Project scaffold, documentation, and local skills (`rust-best-practices`, `memory-hierarchy-and-caches`, `simd-intrinsics`, `floating-point`, `universal-scalability-law`) are ready. Next step is branching from `main` to build the pure-Rust weight loaders, tokenizer, transformer forward pass with KV cache, and profiler.
+Core pure-Rust inference engine (Llama-2 `.bin` + SafeTensors loaders, BPE tokenizer, RoPE/GQA/SwiGLU forward pass, KV cache, sampler, and stage profiler) is complete and verified against `stories15M.bin`.
 
-## Resume Checklist
-1. Read `PLAN.md` and check current git branch (`git status && git branch -a`).
-2. Run `cargo test` to verify unit & integration tests.
-3. Run `./scripts/download_weights.sh` if `weights/stories15M.bin` is not present locally, then run `--profile`.
+## Resume Checklist & Next Ideas
+1. Run `cargo test` and `./scripts/download_weights.sh` to reproduce the baseline profiler report.
+2. Next optimization ideas: multi-threaded `matmul` across output rows (`std::thread::scope`), explicit AVX2/NEON SIMD dot products, and `Q8_0` int8 weight quantization to break the single-thread memory-bandwidth bottleneck (~6.13 GB/s -> multi-core RAM saturation).
