@@ -1,0 +1,10 @@
+[package]
+name = "tiny-llm-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Pure Rust tiny LLM inference engine from scratch with KV cache, SafeTensors/Llama2 loaders, and stage profiler"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
