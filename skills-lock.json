@@ -40,6 +40,14 @@
       "source": "mohitmishra786/low-level-dev-skills",
       "sourceType": "github"
     },
+    "technical-writing": {
+      "commit": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "computedHash": "b11a3fc8b32b1f6eb7478d9d4baff76e88a23a2d585099de39865bf7dd72a6a2",
+      "installMode": "copy",
+      "skillPath": "plugins/technical-writer/skills/technical-writing/SKILL.md",
+      "source": "riekelt/technical-writer",
+      "sourceType": "github"
+    },
     "universal-scalability-law": {
       "commit": "35766f5523b532a7d4dbfaa951fd74451abda7f0",
       "computedHash": "4fbfe6a87af51a0c0755bb15ac16aa3c509bec850870906f736a3d64d2c6b63a",

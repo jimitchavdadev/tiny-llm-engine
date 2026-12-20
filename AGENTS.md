@@ -18,3 +18,4 @@ When opening this repository in a new session:
 - `floating-point`
 - `universal-scalability-law`
 - `e2e-testing-patterns`
+- `technical-writing`
